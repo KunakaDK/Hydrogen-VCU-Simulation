@@ -1,0 +1,81 @@
+=== nominal_power_follower (final OFF, t=1961.60 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+   1957.00 s  READY -> SHUTDOWN (key off at standstill)
+   1961.10 s  SHUTDOWN -> OFF (fuel cell off, contactors opened)
+  distance 21.816 km, H2 0.350 kg (1.606 kg/100 km; SOC-corrected 1.572, FC eff 0.499), SOC 0.600 -> 0.609 [min 0.590, max 0.609], FC starts 1, regen 0.528 kWh, speed RMS error 1.443 km/h
+=== nominal_thermostat (final OFF, t=1961.60 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+   1957.00 s  READY -> SHUTDOWN (key off at standstill)
+   1961.10 s  SHUTDOWN -> OFF (fuel cell off, contactors opened)
+  distance 21.816 km, H2 0.258 kg (1.184 kg/100 km; SOC-corrected 1.417, FC eff 0.556), SOC 0.600 -> 0.535 [min 0.491, max 0.600], FC starts 1, regen 0.528 kWh, speed RMS error 1.443 km/h
+=== bms_can_timeout (final SAFE_STATE, t=230.01 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+    200.21 s  READY -> SAFE_STATE (U0111)
+    200.21 s  DTC U0111  BMS frame timeout
+  distance 2.682 km, H2 0.037 kg (1.396 kg/100 km; SOC-corrected 1.528, FC eff 0.489), SOC 0.600 -> 0.596 [min 0.590, max 0.601], FC starts 1, regen 0.025 kWh, speed RMS error 1.564 km/h
+=== bms_counter_frozen (final SAFE_STATE, t=180.01 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+    150.30 s  READY -> SAFE_STATE (U0401)
+    150.30 s  DTC U0401  BMS rolling counter error
+  distance 1.479 km, H2 0.016 kg (1.090 kg/100 km; SOC-corrected 1.376, FC eff 0.543), SOC 0.600 -> 0.595 [min 0.595, max 0.601], FC starts 1, regen 0.025 kWh, speed RMS error 1.712 km/h
+=== precharge_failure (final SAFE_STATE, t=10.01 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      2.01 s  PRECHARGE -> SAFE_STATE (P0A0A)
+      2.01 s  DTC P0A0A  precharge failed: DC link did not reach 95 % of pack voltage
+  distance 0.000 km, H2 0.000 kg (0.000 kg/100 km; SOC-corrected 0.000, FC eff 0.000), SOC 0.600 -> 0.600 [min 0.600, max 0.600], FC starts 0, regen 0.000 kWh, speed RMS error 0.000 km/h
+=== brake_override (final READY, t=120.01 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+    100.00 s  DTC C0001  accelerator and brake pressed together: brake override
+  distance 0.882 km, H2 0.014 kg (1.552 kg/100 km; SOC-corrected 1.575, FC eff 0.547), SOC 0.600 -> 0.600 [min 0.595, max 0.600], FC starts 1, regen 0.033 kWh, speed RMS error 2.790 km/h
+=== battery_cooling_failure (final OFF, t=1958.51 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+    739.80 s  READY -> SAFE_STATE (P0A7F)
+   1957.00 s  SAFE_STATE -> OFF (key cycle)
+    544.70 s  DTC P0A7E  battery over-temperature: torque derated
+    739.80 s  DTC P0A7F  battery critical fault (temperature)
+  distance 8.181 km, H2 0.135 kg (1.649 kg/100 km; SOC-corrected 1.584, FC eff 0.498), SOC 0.600 -> 0.606 [min 0.590, max 0.606], FC starts 1, regen 0.189 kWh, speed RMS error 1.445 km/h
+=== fuel_cell_fault (final OFF, t=1958.51 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+    300.10 s  READY -> LIMP (fuel-cell path unavailable)
+   1957.00 s  LIMP -> SHUTDOWN (key off at standstill)
+   1957.01 s  SHUTDOWN -> OFF (fuel cell off, contactors opened)
+    300.10 s  DTC P1F01  fuel-cell system fault
+  distance 21.780 km, H2 0.052 kg (0.241 kg/100 km; SOC-corrected 1.610, FC eff 0.503), SOC 0.600 -> 0.253 [min 0.251, max 0.604], FC starts 1, regen 0.533 kWh, speed RMS error 1.491 km/h
+=== hydrogen_low (final OFF, t=1958.51 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+    444.60 s  READY -> LIMP (fuel-cell path unavailable)
+   1957.00 s  LIMP -> SHUTDOWN (key off at standstill)
+   1957.01 s  SHUTDOWN -> OFF (fuel cell off, contactors opened)
+    444.60 s  DTC P1F03  hydrogen pressure low
+  distance 21.782 km, H2 0.083 kg (0.380 kg/100 km; SOC-corrected 1.628, FC eff 0.494), SOC 0.600 -> 0.289 [min 0.287, max 0.604], FC starts 1, regen 0.533 kWh, speed RMS error 1.495 km/h
+=== pedal_out_of_range (final SAFE_STATE, t=170.01 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+    150.05 s  READY -> SAFE_STATE (U0100)
+    150.00 s  DTC U0400  frame 0x100 rejected: OUT_OF_RANGE
+    150.05 s  DTC U0100  driver input frame timeout
+  distance 1.346 km, H2 0.016 kg (1.192 kg/100 km; SOC-corrected 1.497, FC eff 0.543), SOC 0.600 -> 0.595 [min 0.595, max 0.601], FC starts 1, regen 0.025 kWh, speed RMS error 1.714 km/h
+=== high_soc_regen_limit (final OFF, t=503.60 s)
+      0.00 s  OFF -> PRECHARGE (key on, BMS and inverter alive)
+      0.76 s  PRECHARGE -> CLOSE_MAIN (DC link >= 95 % of pack voltage)
+      0.87 s  CLOSE_MAIN -> READY (main contactor closed)
+    499.00 s  READY -> SHUTDOWN (key off at standstill)
+    503.10 s  SHUTDOWN -> OFF (fuel cell off, contactors opened)
+  distance 5.454 km, H2 0.023 kg (0.415 kg/100 km; SOC-corrected 1.510, FC eff 0.493), SOC 0.930 -> 0.862 [min 0.858, max 0.930], FC starts 2, regen 0.131 kWh, speed RMS error 1.444 km/h
